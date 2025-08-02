@@ -1,0 +1,330 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html,
+body {
+    background-color: black;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+.main {
+    background-image: url("assets/imges/bg.jpg.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 70vh;
+    position: relative;
+    width: 100%;
+}
+
+.main .box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70vh;
+    background-color: black;
+    opacity: 0.69;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    height: 62px;
+    padding: 0 20px;
+}
+
+nav img {
+    width: 130px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    font-family: "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    height: calc(100% - 62px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    position: relative;
+    gap: 23px;
+    padding: 0 20px;
+    text-align: center;
+    width: 100%;
+}
+
+.hero .headline {
+    font-weight: bolder;
+    font-size: 2rem;
+    max-width: 800px;
+    width: 100%;
+}
+
+.hero .subtext {
+    font-size: 1.4rem;
+    font-weight: 400;
+}
+
+.hero .description {
+    font-size: 1rem;
+    font-weight: 400;
+    max-width: 600px;
+    width: 100%;
+}
+
+.hero .email-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.hero .email-box input {
+    padding: 16px;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 300px;
+    color: white;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.2);
+    border: 1px solid rgba(246, 238, 238, 0.5);
+}
+
+.hero .email-box button {
+    padding: 16px 20px;
+    font-size: 1.1rem;
+    background-color: rgb(229, 9, 20);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.separation {
+    height: 7px;
+    background-color: rgb(29, 28, 28);
+    margin: 0 auto;
+    width: 100%;
+}
+
+.btn {
+    font-family: 'Poppins', sans-serif;
+    padding: 6px 12px;
+    font-weight: 400;
+    background-color: rgba(0, 0, 0, 0.02);
+    color: white;
+    border: 1px solid white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-red {
+    background-color: rgb(229, 9, 20);
+    color: white;
+    border-radius: 4px;
+    padding: 8px 24px;
+    font-size: 18px;
+    border: none;
+}
+
+.btn-red-sm {
+    background-color: rgb(229, 9, 20);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.first,
+.second {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    padding-left: 15%;
+    padding-top: 10%;
+}
+
+.secImgText,
+.secImgText1 {
+    display: flex;
+    align-items: center;
+    gap: 150px;
+}
+
+.text,
+.text1 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.faq h2 {
+    text-align: center;
+    font-size: 48px;
+}
+
+.faq {
+    background-color: black;
+    color: white;
+    padding: 34px;
+    font-size: 24px;
+}
+
+.faqbox {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(48, 46, 46);
+    padding: 24px;
+    max-width: 60vw;
+    margin: 34px auto;
+    cursor: pointer;
+    transition: all 1s ease-out;
+}
+
+.faqbox svg {
+    filter: invert(1);
+}
+
+.faqbox:hover {
+    background-color: #414141;
+    color: white;
+}
+
+footer {
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+    padding: 14px;
+}
+
+footer .Questions {
+    padding: 34px 0;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+    gap: 30px;
+}
+
+.footer a {
+    font-size: 14px;
+    color: white;
+    text-decoration: none;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    min-width: 120px;
+}
+
+@media screen and (max-width: 768px) {
+    .hero .headline {
+        font-size: 1.5rem;
+    }
+
+    .hero .subtext {
+        font-size: 1.2rem;
+    }
+
+    .hero .description {
+        font-size: 0.9rem;
+    }
+
+    .btn-red {
+        font-size: 1rem;
+        padding: 8px 16px;
+    }
+
+    nav {
+        padding: 0 10px;
+    }
+
+    .secImgText,
+    .secImgText1 {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .first,
+    .second {
+        padding: 40px 20px;
+    }
+
+    .text,
+    .text1 {
+        font-size: 1.2rem;
+        padding: 0 10px;
+    }
+
+    .secImg img {
+        width: 80%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    .footer {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .footer-item {
+        gap: 12px;
+    }
+
+    .faqbox {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-item {
+        align-items: center;
+    }
+}
